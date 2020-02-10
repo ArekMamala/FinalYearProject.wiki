@@ -1,0 +1,1 @@
+For the user data we are using Firebase for our server. Firebase Storage is a standalone solution for uploading user-generated content like images and videos from an iOS and Android device, as well as the Web. Firebase Storage is designed specifically to scale your apps, provide security, and ensure network resiliency.
